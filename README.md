@@ -1,12 +1,6 @@
 ## Emmanuelle Pilon
 
-**`Computer Science Student @ University of Montreal`**
-
-I’m a 21-year-old, third year Computer Science student at the University of Montreal (UdeM). I'm part of the hacking club at UdeM, and I just concluded my internship as a software developper at Desjardins.
-
-I’m really into cybersecurity and love doing CTF challenges on TryHackMe and others. I’m also a huge car enthusiast and can’t get enough of F1 races. In my spare time, I enjoy skiing, playing video games, and I’m fascinated by space and astronomy.
-
----
+**`Computer Science Grad @ University of Montreal`**
 
 ## 🧰 Languages and Tools
 
